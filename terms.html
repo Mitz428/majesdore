@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>利用規約・施設利用ルール | MAJESDORE（マジェスドーレ）</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Oswald:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="hub-header">
+    <div class="container header-container">
+      <a href="index.html" class="header-brand" aria-label="MAJESDORE">
+        <img src="img/logo.png" alt="マジェスドーレ Majesdore">
+      </a>
+
+      <nav class="header-links">
+        <a href="index.html" class="nav-item-link">Top</a>
+        <a href="personal.html" class="nav-item-link">Personal</a>
+        <a href="rental.html" class="nav-item-link">Rental</a>
+        <a href="index.html#facility" class="nav-item-link">Facility</a>
+        <a href="index.html#access" class="nav-item-link">Access</a>
+      </nav>
+
+      <div>
+        <button class="btn-menu-toggle" id="btnMenuToggle" aria-label="メニュー">
+          <div class="menu-bars-icon">
+            <span></span>
+            <span></span>
+          </div>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dual-Layer Drawer Menu -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+  <div class="menu-layer-orange" id="menuLayerOrange"></div>
+  <aside class="menu-panel" id="menuPanel" aria-label="メニューナビゲーション">
+    <div class="panel-header">
+      <img src="img/logo.png" alt="MAJESDORE" style="height: 36px; width: auto;">
+      <button class="btn-menu-toggle" id="panelCloseBtn" aria-label="閉じる">
+        <span style="font-size: 1.3rem; margin-right: 4px;">✕</span>
+        <span>Close</span>
+      </button>
+    </div>
+
+    <div class="panel-links">
+      <a href="index.html" class="panel-link-card">
+        <span class="panel-link-en">00 Top</span>
+        <span class="panel-link-ja">トップページ</span>
+      </a>
+      <a href="personal.html" class="panel-link-card">
+        <span class="panel-link-en">01 Personal</span>
+        <span class="panel-link-ja">パーソナルトレーニング</span>
+      </a>
+      <a href="rental.html" class="panel-link-card">
+        <span class="panel-link-en">02 Rental</span>
+        <span class="panel-link-ja">レンタルジム（時間貸し）</span>
+      </a>
+      <a href="terms.html" class="panel-link-card">
+        <span class="panel-link-en">Terms</span>
+        <span class="panel-link-ja">利用規約・施設ルール</span>
+      </a>
+      <a href="privacy.html" class="panel-link-card">
+        <span class="panel-link-en">Privacy</span>
+        <span class="panel-link-ja">プライバシーポリシー</span>
+      </a>
+    </div>
+
+    <div class="panel-footer-actions">
+      <a href="personal.html#counseling-form" class="btn-pill btn-pill-orange menu-close-action" style="width: 100%;">
+        <span>パーソナル無料相談</span>
+        <svg viewBox="0 0 20 20"><path d="M12 4l-1.4 1.4L15.2 10H4v2h11.2l-4.6 4.6L12 18l8-8z"/></svg>
+      </a>
+      <a href="rental.html#reserve" class="btn-pill btn-pill-black menu-close-action" style="width: 100%;">
+        <span>レンタル予約（カレンダー）</span>
+        <svg viewBox="0 0 20 20"><path d="M12 4l-1.4 1.4L15.2 10H4v2h11.2l-4.6 4.6L12 18l8-8z"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <a href="index.html">Top</a>
+          <span class="sep">/</span>
+          <span>Terms of Use</span>
+        </nav>
+
+        <div>
+          <span class="hero-badge-tag">LEGAL &amp; RULES</span>
+          <h1 class="subpage-title-en">Terms of Use</h1>
+          <p class="subpage-title-ja">利用規約・施設利用ルール</p>
+          <p class="subpage-lead">
+            MAJESDORE（マジェスドーレ）をすべての利用者様に安心・快適にご利用いただくための規約です。ご予約・ご利用前に必ずご確認ください。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec-wrap sec-wrap-gray">
+      <div class="container">
+        <div class="legal-doc-wrap">
+          <p class="legal-lead">
+            本規約は、MAJESDORE（以下「当施設」といいます）のパーソナルトレーニングおよびレンタルスペースをご利用いただくすべての利用者様に適用されます。施設をご予約・ご利用いただいた時点で、本規約のすべての内容に同意されたものとみなします。
+          </p>
+
+          <article class="legal-article">
+            <h3>利用後の整理整頓</h3>
+            <ul class="legal-list">
+              <li>利用後は、使用した器具・備品を元の場所へ戻し、<strong>次の利用者がすぐに使用できる状態</strong>に整えてください。</li>
+              <li>ジム内にごみを残さないよう、ご利用後に必ず確認してください。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>喫煙について</h3>
+            <ul class="legal-list">
+              <li>ジム内では、<strong>紙タバコ・電子タバコ・iQOS等を含め、喫煙を禁止</strong>します。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>備品・設備の破損・紛失</h3>
+            <ul class="legal-list">
+              <li>備品・設備等を破損または紛失した場合、<strong>修理・交換等に必要となる費用をご負担いただきます。</strong></li>
+              <li>破損・紛失が発生した場合は、速やかにご連絡ください。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>飲食について</h3>
+            <ul class="legal-list">
+              <li>ジム内での飲食はご遠慮ください。</li>
+              <li><strong>水・スポーツドリンク・プロテイン等の水分補給を目的としたものは可</strong>とします。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>利用時間について</h3>
+            <ul class="legal-list">
+              <li>利用時間を厳守してください。<strong>入室・退室・片付けの時間も予約時間に含まれます。</strong></li>
+              <li>次の利用者の迷惑となるため、予約時間を超えての利用はできません。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>水・タオルの利用</h3>
+            <ul class="legal-list">
+              <li>水は<strong>1本100円</strong>で購入できます。</li>
+              <li>タオルは、<strong>1セッションにつき2枚まで100円</strong>でレンタルできます。</li>
+              <li>使用済みタオルは洗濯機の中へ入れてください。洗濯機使用中の場合は、洗濯機の上に置いてください。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>マグネットの運用（入退室管理）</h3>
+            <ul class="legal-list">
+              <li>利用中は、扉の内側にある<strong>オレンジ色のマグネットを扉の外側へ移動</strong>してください。</li>
+              <li>退室時は、マグネットを<strong>扉の内側へ戻してから退室</strong>してください。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>無断利用・無断延長</h3>
+            <ul class="legal-list">
+              <li>予約なしで無断利用した場合、または予約時間を超えて無断利用した場合は、<strong>違約金として10万円を請求する場合があります。</strong></li>
+              <li>無断利用・無断延長によって損害が発生した場合は、別途その損害についても請求する場合があります。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>他の利用者への迷惑行為</h3>
+            <ul class="legal-list">
+              <li>他のトレーナー・利用者等に損害や迷惑を与える行為を行った場合、その行為によって発生した<strong>損害について責任を負っていただきます。</strong></li>
+              <li>他の利用者の営業・利用等に支障を生じさせた場合も、状況に応じて損害賠償等を請求する場合があります。</li>
+            </ul>
+          </article>
+
+          <article class="legal-article">
+            <h3>規約違反</h3>
+            <ul class="legal-list">
+              <li>本規約に定めるルールに違反した場合、<strong>違約金として1万円を請求する場合があります。</strong></li>
+              <li>規約違反によって施設・設備・備品・他の利用者等に損害が発生した場合は、違約金とは別に、その損害についても賠償を請求する場合があります。</li>
+            </ul>
+          </article>
+
+          <div class="legal-consent-box">
+            <h4>利用者同意事項</h4>
+            <p>
+              当施設をご利用いただくにあたり、本規約を読み、内容を理解したうえで、規約を遵守して施設を利用することに同意いただきます。また、規約に違反した場合の違約金・損害賠償等についてもご確認のうえお申し込みください。
+            </p>
+          </div>
+
+          <p class="legal-meta">制定・改定：MAJESDORE（マジェスドーレ）</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="hub-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <img src="img/logo.png" alt="MAJESDORE" style="height: 44px; width: auto; filter: brightness(0) invert(1); margin-bottom: 12px;">
+          <p style="font-size: 0.85rem; color: #aaa;">完全個室パーソナルジム＆時間貸しレンタルスペース</p>
+        </div>
+        <div class="footer-nav-links">
+          <a href="index.html">Top</a>
+          <a href="personal.html">Personal</a>
+          <a href="rental.html">Rental</a>
+          <a href="index.html#facility">Facility</a>
+          <a href="index.html#access">Access</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal-links">
+          <a href="terms.html">利用規約・施設ルール</a>
+          <a href="privacy.html">プライバシーポリシー</a>
+        </div>
+        <div class="footer-copy">
+          &copy; 2026 MAJESDORE. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
