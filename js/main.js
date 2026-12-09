@@ -1,9 +1,9 @@
 /**
- * MAJESDORE - Minimalist ballaholic Hub Interaction Script
+ * MAJESDORE - Architectural Editorial Interaction Script
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // 1. Page Loader Curtain Unmask Animation (ballaholic style)
+  // 1. Page Loader Curtain Unmask Animation
   const loader = document.getElementById('pageLoader');
   if (loader) {
     setTimeout(() => {
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 280);
   }
 
-  // 2. Header Scroll Shadow
+  // 2. Header Scroll Border
   const header = document.querySelector('.hub-header');
   if (header) {
     window.addEventListener('scroll', () => {
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }, { passive: true });
   }
 
-  // 3. Dual-Layer Drawer Menu (Orange -> White panel slide)
+  // 3. Dual-Layer Drawer Menu
   const menuToggle = document.getElementById('btnMenuToggle');
   const menuBackdrop = document.getElementById('menuBackdrop');
   const menuOrange = document.getElementById('menuLayerOrange');
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape') closeMenu();
   });
 
-  // 4. Pricing Switcher (Personal vs Rental)
+  // 4. Pricing Switcher (if present)
   const tabBtns = document.querySelectorAll('.tab-btn');
   const pricingPanels = document.querySelectorAll('.pricing-panel');
 
@@ -101,11 +101,19 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
 
       const name = document.getElementById('userName')?.value.trim();
+      const phone = document.getElementById('userPhone')?.value.trim();
       const email = document.getElementById('userEmail')?.value.trim();
       const message = document.getElementById('userMessage')?.value.trim();
+      const agreeTerms = document.getElementById('agreeTerms');
 
-      if (!name || !email || !message) {
-        alert('必須項目（お名前、メールアドレス、ご相談内容）をご入力ください。');
+      if (!name || !phone || !email || !message) {
+        alert('必須項目（お名前、電話番号、メールアドレス、ご相談内容）をご入力ください。');
+        return;
+      }
+
+      if (agreeTerms && !agreeTerms.checked) {
+        alert('利用規約・施設ルールおよびプライバシーポリシーへの同意にチェックを入れてください。');
+        agreeTerms.focus();
         return;
       }
 
@@ -180,5 +188,17 @@ document.addEventListener('DOMContentLoaded', () => {
     );
 
     revealTargets.forEach(el => observer.observe(el));
+  }
+
+  // 8. Auto-increment Career Years (2010 start -> 16 in 2026, 17 in 2027...)
+  const careerYearEls = document.querySelectorAll('.js-career-years');
+  if (careerYearEls.length > 0) {
+    const currentYear = new Date().getFullYear();
+    careerYearEls.forEach(el => {
+      const startYear = parseInt(el.getAttribute('data-start-year'), 10);
+      if (!Number.isNaN(startYear)) {
+        el.textContent = String(Math.max(1, currentYear - startYear));
+      }
+    });
   }
 });
